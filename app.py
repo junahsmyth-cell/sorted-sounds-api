@@ -27,7 +27,9 @@ def process():
         mg.process(
             target=target_path,
             reference=ref_path,
-            results=[mg.Result(out_path)]
+            results=[
+                mg.pcm24(out_path)
+            ]
         )
 
         # Clean up inputs
